@@ -1,0 +1,6 @@
+1. database create
+2. sql file upload
+3. Config.php file edit
+4. Admin 
+Username: masudparvejpasha 
+Password: pasha22558800
